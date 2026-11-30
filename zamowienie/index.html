@@ -30,6 +30,10 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 
 <link rel='stylesheet' id='select2-css' href='/makajuto-sklep/wp-content/plugins/woocommerce/assets/css/select2.css?ver=11.3.0' media='all' />
+<link rel='stylesheet' id='payu-gateway-css' href='/makajuto-sklep/wp-content/plugins/woo-payu-payment-gateway/assets/css/payu-gateway.css?ver=2.12.2' media='all' />
+<link rel='stylesheet' id='easypack-front-css' href='/makajuto-sklep/wp-content/plugins/inpost-for-woocommerce/resources/assets/css/front.css?ver=1783926642' media='all' />
+<link rel='stylesheet' id='easypack-jbox-css-css' href='/makajuto-sklep/wp-content/plugins/inpost-for-woocommerce/resources/assets/css/jBox.all.min.css?ver=2.0.1' media='all' />
+<link rel='stylesheet' id='geowidget-css-css' href='/makajuto-sklep/wp-content/plugins/inpost-for-woocommerce/resources/assets/css/inpost-geowidget.css?ver=2.0.1' media='all' />
 <script id="jquery-core-js" src="/makajuto-sklep/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
 <script id="jquery-migrate-js" src="/makajuto-sklep/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
 <script data-wp-strategy="defer" defer id="wc-jquery-blockui-js" src="/makajuto-sklep/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.0"></script>
@@ -57,7 +61,7 @@ var wc_address_i18n_params = {"locale":"{\"PL\":{\"postcode\":{\"priority\":65},
 <script data-wp-strategy="defer" defer id="wc-address-i18n-js" src="/makajuto-sklep/wp-content/plugins/woocommerce/assets/js/frontend/address-i18n.min.js?ver=11.3.0"></script>
 <script data-wp-strategy="defer" defer id="wc-custom-place-order-button-js" src="/makajuto-sklep/wp-content/plugins/woocommerce/assets/js/frontend/utils/custom-place-order-button.min.js?ver=11.3.0"></script>
 <script id="wc-checkout-js-extra">
-var wc_checkout_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","update_order_review_nonce":"34c81e1b69","apply_coupon_nonce":"01790bb657","remove_coupon_nonce":"39c36a3d0e","option_guest_checkout":"yes","checkout_url":"/?wc-ajax=checkout","is_checkout":"1","debug_mode":"1","i18n_checkout_error":"Wyst\u0105pi\u0142 b\u0142\u0105d podczas przetwarzania twojego zam\u00f3wienia. Przed ponownym z\u0142o\u017ceniem zam\u00f3wienia sprawd\u017a, czy w twojej metodzie p\u0142atno\u015bci nie ma \u017cadnych op\u0142at i przejrzyj \u003Ca href=\"/makajuto-sklep/moje-konto/orders/\"\u003Ehistori\u0119 zam\u00f3wie\u0144\u003C/a\u003E.","gateways_with_custom_place_order_button":[]};
+var wc_checkout_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","update_order_review_nonce":"ef7a27ee71","apply_coupon_nonce":"80fa2bd7fe","remove_coupon_nonce":"7b497ea84c","option_guest_checkout":"yes","checkout_url":"/?wc-ajax=checkout","is_checkout":"1","debug_mode":"1","i18n_checkout_error":"Wyst\u0105pi\u0142 b\u0142\u0105d podczas przetwarzania twojego zam\u00f3wienia. Przed ponownym z\u0142o\u017ceniem zam\u00f3wienia sprawd\u017a, czy w twojej metodzie p\u0142atno\u015bci nie ma \u017cadnych op\u0142at i przejrzyj \u003Ca href=\"/makajuto-sklep/moje-konto/orders/\"\u003Ehistori\u0119 zam\u00f3wie\u0144\u003C/a\u003E.","gateways_with_custom_place_order_button":[]};
 //# sourceURL=wc-checkout-js-extra
 </script>
 <script data-wp-strategy="defer" defer id="wc-checkout-js" src="/makajuto-sklep/wp-content/plugins/woocommerce/assets/js/frontend/checkout.min.js?ver=11.3.0"></script>
@@ -125,7 +129,7 @@ var wc_checkout_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 		<label class="woocommerce-form__label woocommerce-form__label-for-checkbox woocommerce-form-login__rememberme">
 			<input class="woocommerce-form__input woocommerce-form__input-checkbox" name="rememberme" type="checkbox" id="rememberme" value="forever" /> <span>Zapamiętaj mnie</span>
 		</label>
-		<input type="hidden" id="woocommerce-login-nonce" name="woocommerce-login-nonce" value="33f8987a9f" /><input type="hidden" name="_wp_http_referer" value="/zamowienie/" />		<input type="hidden" name="redirect" value="/makajuto-sklep/zamowienie/" />
+		<input type="hidden" id="woocommerce-login-nonce" name="woocommerce-login-nonce" value="c059aa3f51" /><input type="hidden" name="_wp_http_referer" value="/zamowienie/" />		<input type="hidden" name="redirect" value="/makajuto-sklep/zamowienie/" />
 		<button type="submit" class="woocommerce-button button woocommerce-form-login__submit" name="login" value="Logowanie">Logowanie</button>
 	</p>
 	<p class="lost_password">
@@ -295,13 +299,22 @@ var wc_checkout_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 </table>
 <div id="payment" class="woocommerce-checkout-payment">
 			<ul class="wc_payment_methods payment_methods methods" aria-label="Metody płatności">
-			<li class="wc_payment_method payment_method_bacs">
-	<input id="payment_method_bacs" type="radio" class="input-radio" name="payment_method" value="bacs"  checked='checked' data-order_button_text="" />
+			<li class="wc_payment_method payment_method_payustandard">
+	<input id="payment_method_payustandard" type="radio" class="input-radio" name="payment_method" value="payustandard"  checked='checked' data-order_button_text="" />
+
+	<label for="payment_method_payustandard">
+		Szybka płatność PayU (BLIK, przelew online, karta) <img decoding="async" src="/makajuto-sklep/wp-content/plugins/woo-payu-payment-gateway/assets/images/logo-payu.svg" alt="Szybka płatność PayU (BLIK, przelew online, karta)" />	</label>
+			<div class="payment_box payment_method_payustandard" >
+			<p>Przekierujemy Cię na stronę wyboru metody płatności.</p>
+		</div>
+	</li>
+<li class="wc_payment_method payment_method_bacs">
+	<input id="payment_method_bacs" type="radio" class="input-radio" name="payment_method" value="bacs"  data-order_button_text="" />
 
 	<label for="payment_method_bacs">
 		Przelew tradycyjny 	</label>
-			<div class="payment_box payment_method_bacs" >
-			<p>Dane do przelewu otrzymasz w mailu z potwierdzeniem zamówienia. Wysyłamy po zaksięgowaniu wpłaty.</p>
+			<div class="payment_box payment_method_bacs" style="display:none;">
+			<p>Dane do przelewu otrzymasz w potwierdzeniu zamówienia. Zamówienie wyślemy po zaksięgowaniu wpłaty.</p>
 		</div>
 	</li>
 		</ul>
@@ -367,7 +380,7 @@ var wc_checkout_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 		
 		<button type="submit" class="button alt" name="woocommerce_checkout_place_order" id="place_order" value="Kupuję i płacę" data-value="Kupuję i płacę">Kupuję i płacę</button>
 		
-		<input type="hidden" id="woocommerce-process-checkout-nonce" name="woocommerce-process-checkout-nonce" value="f090319058" /><input type="hidden" name="_wp_http_referer" value="/zamowienie/" />	</div>
+		<input type="hidden" id="woocommerce-process-checkout-nonce" name="woocommerce-process-checkout-nonce" value="5022d6807f" /><input type="hidden" name="_wp_http_referer" value="/zamowienie/" />	</div>
 </div>
 	</div>
 
@@ -431,8 +444,26 @@ var wc_checkout_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 		})();
 		
 </script>
+<script id="payu-gateway-js" src="/makajuto-sklep/wp-content/plugins/woo-payu-payment-gateway/assets/js/payu-gateway.js?ver=2.12.2"></script>
+<script id="easypack-jquery-modal-js" src="/makajuto-sklep/wp-content/plugins/inpost-for-woocommerce/resources/assets/js/jBox.all.min.js?ver=2.0.1"></script>
+<script id="easypack-geowidget-modal-a11y-js-extra">
+var easypack_geowidget_modal_a11y = {"close_label":"Zamknij","dialog_label":"Wybierz punkt odbioru"};
+//# sourceURL=easypack-geowidget-modal-a11y-js-extra
+</script>
+<script id="easypack-geowidget-modal-a11y-js" src="/makajuto-sklep/wp-content/plugins/inpost-for-woocommerce/resources/assets/js/easypack-geowidget-modal-a11y.js?ver=1783926642"></script>
+<script id="geowidget-inpost-js" src="/makajuto-sklep/wp-content/plugins/inpost-for-woocommerce/resources/assets/js/inpost-geowidget.js?ver=2.0.1"></script>
+<script id="easypack-typ-locker-js-extra">
+var easypack_typ_locker = {"ajaxurl":"/makajuto-sklep/wp-admin/admin-ajax.php","security":"0d5857ae44","updated_text":"Punkt odbioru zosta\u0142 pomy\u015blnie zapisany","error_text":"Wyst\u0105pi\u0142 b\u0142\u0105d"};
+//# sourceURL=easypack-typ-locker-js-extra
+</script>
+<script id="easypack-typ-locker-js" src="/makajuto-sklep/wp-content/plugins/inpost-for-woocommerce/resources/assets/js/typ-locker.js?ver=1795591928"></script>
+<script id="inpost-pl-manage-geowidget-js-extra">
+var inpost_pl_map = {"button_text1":"Wybierz punkt odbioru","button_text2":"Zmie\u0144 Paczkomat","error_text":"Wyst\u0105pi\u0142 b\u0142\u0105d","selected_text":"Wybrany punkt odbioru:","updated_text":"Punkt odbioru zosta\u0142 pomy\u015blnie zapisany","geowidget_v5_token":"","inpost_methods":[],"ajaxurl":"/makajuto-sklep/wp-admin/admin-ajax.php","security":"0d5857ae44","preloader":"/makajuto-sklep/wp-content/plugins/inpost-for-woocommerce/resources/assets/images/inpost-pl-loader.gif"};
+//# sourceURL=inpost-pl-manage-geowidget-js-extra
+</script>
+<script id="inpost-pl-manage-geowidget-js" src="/makajuto-sklep/wp-content/plugins/inpost-for-woocommerce/resources/assets/js/inpost-pl.js?ver=2.0.1"></script>
 <script id="mk-site-js-extra">
-var MK = {"ajax":"/?wc-ajax=%%endpoint%%","koszyk":"/makajuto-sklep/koszyk/","nonce":"3446ed37c0","admin":"/makajuto-sklep/wp-admin/admin-ajax.php"};
+var MK = {"ajax":"/?wc-ajax=%%endpoint%%","koszyk":"/makajuto-sklep/koszyk/","nonce":"ae50bea3de","admin":"/makajuto-sklep/wp-admin/admin-ajax.php"};
 //# sourceURL=mk-site-js-extra
 </script>
 <script data-wp-strategy="defer" defer id="mk-site-js" src="/makajuto-sklep/wp-content/themes/makajuto/assets/js/site.js?ver=1795804348"></script>

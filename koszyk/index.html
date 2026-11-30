@@ -30,6 +30,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 
 <link rel='stylesheet' id='select2-css' href='/makajuto-sklep/wp-content/plugins/woocommerce/assets/css/select2.css?ver=11.3.0' media='all' />
+<link rel='stylesheet' id='payu-gateway-css' href='/makajuto-sklep/wp-content/plugins/woo-payu-payment-gateway/assets/css/payu-gateway.css?ver=2.12.2' media='all' />
+<link rel='stylesheet' id='easypack-front-css' href='/makajuto-sklep/wp-content/plugins/inpost-for-woocommerce/resources/assets/css/front.css?ver=1783926642' media='all' />
 <script id="jquery-core-js" src="/makajuto-sklep/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
 <script id="jquery-migrate-js" src="/makajuto-sklep/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
 <script data-wp-strategy="defer" defer id="wc-jquery-blockui-js" src="/makajuto-sklep/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.0"></script>
@@ -55,7 +57,7 @@ var wc_address_i18n_params = {"locale":"{\"PL\":{\"postcode\":{\"priority\":65},
 </script>
 <script data-wp-strategy="defer" defer id="wc-address-i18n-js" src="/makajuto-sklep/wp-content/plugins/woocommerce/assets/js/frontend/address-i18n.min.js?ver=11.3.0"></script>
 <script id="wc-cart-js-extra">
-var wc_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","update_shipping_method_nonce":"14d753eca1","apply_coupon_nonce":"01790bb657","remove_coupon_nonce":"39c36a3d0e"};
+var wc_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","update_shipping_method_nonce":"76f66174c4","apply_coupon_nonce":"80fa2bd7fe","remove_coupon_nonce":"7b497ea84c"};
 //# sourceURL=wc-cart-js-extra
 </script>
 <script data-wp-strategy="defer" defer id="wc-cart-js" src="/makajuto-sklep/wp-content/plugins/woocommerce/assets/js/frontend/cart.min.js?ver=11.3.0"></script>
@@ -118,7 +120,7 @@ var wc_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-
 								<tr class="woocommerce-cart-form__cart-item cart_item">
 
 						<td class="product-remove">
-							<a role="button" href="/makajuto-sklep/koszyk/?remove_item=9c779f56f336b3c812343434f57b6a0e&#038;_wpnonce=1197d84d90" class="remove" aria-label="Usuń Karnet z kopertą: Z ANIOŁAMI 12. Posyłam Ci Anioła Czułości z koszyka" data-product_id="7301" data-product_sku="21510002">&times;</a>						</td>
+							<a role="button" href="/makajuto-sklep/koszyk/?remove_item=9c779f56f336b3c812343434f57b6a0e&#038;_wpnonce=d3c453ae37" class="remove" aria-label="Usuń Karnet z kopertą: Z ANIOŁAMI 12. Posyłam Ci Anioła Czułości z koszyka" data-product_id="7301" data-product_sku="21510002">&times;</a>						</td>
 
 						<td class="product-thumbnail">
 						<a href="/makajuto-sklep/produkt/karnet-z-koperta-z-aniolami-12-posylam-ci-aniola-czulosci/"><img fetchpriority="high" decoding="async" width="360" height="521" src="/makajuto-sklep/wp-content/uploads/2026/11/karnet-z-koperta-z-aniolami-12-posylam-ci-aniola-czulosci-26487031_100027-360x521.webp" class="attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Karnet z kopertą: Z ANIOŁAMI 12. Posyłam Ci Anioła Czułości" srcset="/makajuto-sklep/wp-content/uploads/2026/11/karnet-z-koperta-z-aniolami-12-posylam-ci-aniola-czulosci-26487031_100027-360x521.webp 360w, /makajuto-sklep/wp-content/uploads/2026/11/karnet-z-koperta-z-aniolami-12-posylam-ci-aniola-czulosci-26487031_100027-207x300.webp 207w, /makajuto-sklep/wp-content/uploads/2026/11/karnet-z-koperta-z-aniolami-12-posylam-ci-aniola-czulosci-26487031_100027-242x350.webp 242w, /makajuto-sklep/wp-content/uploads/2026/11/karnet-z-koperta-z-aniolami-12-posylam-ci-aniola-czulosci-26487031_100027-52x76.webp 52w, /makajuto-sklep/wp-content/uploads/2026/11/karnet-z-koperta-z-aniolami-12-posylam-ci-aniola-czulosci-26487031_100027-720x1043.webp 720w, /makajuto-sklep/wp-content/uploads/2026/11/karnet-z-koperta-z-aniolami-12-posylam-ci-aniola-czulosci-26487031_100027.webp 899w" sizes="(max-width: 360px) 100vw, 360px" /></a>						</td>
@@ -131,10 +133,10 @@ var wc_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-
 
 						<td class="product-quantity" data-title="Ilość">
 						<div class="quantity">
-		<label class="screen-reader-text" for="quantity_6b09d4b0c7436">ilość Karnet z kopertą: Z ANIOŁAMI 12. Posyłam Ci Anioła Czułości</label>
+		<label class="screen-reader-text" for="quantity_6b0d3901cdd17">ilość Karnet z kopertą: Z ANIOŁAMI 12. Posyłam Ci Anioła Czułości</label>
 	<input
 		type="number"
-				id="quantity_6b09d4b0c7436"
+				id="quantity_6b0d3901cdd17"
 		class="input-text qty text"
 		name="cart[9c779f56f336b3c812343434f57b6a0e][qty]"
 		value="2"
@@ -155,7 +157,7 @@ var wc_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-
 										<tr class="woocommerce-cart-form__cart-item cart_item">
 
 						<td class="product-remove">
-							<a role="button" href="/makajuto-sklep/koszyk/?remove_item=7f489f642a0ddb10272b5c31057f0663&#038;_wpnonce=1197d84d90" class="remove" aria-label="Usuń Karnet z kopertą: Z ANIOŁAMI 5. Posyłam Ci Anioła Szczęścia z koszyka" data-product_id="7270" data-product_sku="21910005">&times;</a>						</td>
+							<a role="button" href="/makajuto-sklep/koszyk/?remove_item=7f489f642a0ddb10272b5c31057f0663&#038;_wpnonce=d3c453ae37" class="remove" aria-label="Usuń Karnet z kopertą: Z ANIOŁAMI 5. Posyłam Ci Anioła Szczęścia z koszyka" data-product_id="7270" data-product_sku="21910005">&times;</a>						</td>
 
 						<td class="product-thumbnail">
 						<a href="/makajuto-sklep/produkt/karnet-z-koperta-z-aniolami-5-posylam-ci-aniola-szczescia/"><img decoding="async" width="360" height="520" src="/makajuto-sklep/wp-content/uploads/2026/11/karnet-z-koperta-z-aniolami-5-posylam-ci-aniola-szczescia-26487030_100012-360x520.webp" class="attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="Karnet z kopertą: Z ANIOŁAMI 5. Posyłam Ci Anioła Szczęścia" srcset="/makajuto-sklep/wp-content/uploads/2026/11/karnet-z-koperta-z-aniolami-5-posylam-ci-aniola-szczescia-26487030_100012-360x520.webp 360w, /makajuto-sklep/wp-content/uploads/2026/11/karnet-z-koperta-z-aniolami-5-posylam-ci-aniola-szczescia-26487030_100012-208x300.webp 208w, /makajuto-sklep/wp-content/uploads/2026/11/karnet-z-koperta-z-aniolami-5-posylam-ci-aniola-szczescia-26487030_100012-242x350.webp 242w, /makajuto-sklep/wp-content/uploads/2026/11/karnet-z-koperta-z-aniolami-5-posylam-ci-aniola-szczescia-26487030_100012-53x76.webp 53w, /makajuto-sklep/wp-content/uploads/2026/11/karnet-z-koperta-z-aniolami-5-posylam-ci-aniola-szczescia-26487030_100012-720x1040.webp 720w, /makajuto-sklep/wp-content/uploads/2026/11/karnet-z-koperta-z-aniolami-5-posylam-ci-aniola-szczescia-26487030_100012.webp 899w" sizes="(max-width: 360px) 100vw, 360px" /></a>						</td>
@@ -168,10 +170,10 @@ var wc_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-
 
 						<td class="product-quantity" data-title="Ilość">
 						<div class="quantity">
-		<label class="screen-reader-text" for="quantity_6b09d4b0cabd3">ilość Karnet z kopertą: Z ANIOŁAMI 5. Posyłam Ci Anioła Szczęścia</label>
+		<label class="screen-reader-text" for="quantity_6b0d3901cef81">ilość Karnet z kopertą: Z ANIOŁAMI 5. Posyłam Ci Anioła Szczęścia</label>
 	<input
 		type="number"
-				id="quantity_6b09d4b0cabd3"
+				id="quantity_6b0d3901cef81"
 		class="input-text qty text"
 		name="cart[7f489f642a0ddb10272b5c31057f0663][qty]"
 		value="2"
@@ -201,7 +203,7 @@ var wc_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-
 					<button type="submit" class="button" name="update_cart" value="Zaktualizuj koszyk">Zaktualizuj koszyk</button>
 
 					
-					<input type="hidden" id="woocommerce-cart-nonce" name="woocommerce-cart-nonce" value="1197d84d90" /><input type="hidden" name="_wp_http_referer" value="/koszyk/" />				</td>
+					<input type="hidden" id="woocommerce-cart-nonce" name="woocommerce-cart-nonce" value="d3c453ae37" /><input type="hidden" name="_wp_http_referer" value="/koszyk/" />				</td>
 			</tr>
 
 					</tbody>
@@ -274,7 +276,7 @@ var wc_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-
 			</p>
 		
 		<p><button type="submit" name="calc_shipping" value="1" class="button">Aktualizuj</button></p>
-		<input type="hidden" id="woocommerce-shipping-calculator-nonce" name="woocommerce-shipping-calculator-nonce" value="619cc1b5c5" /><input type="hidden" name="_wp_http_referer" value="/koszyk/" />	</section>
+		<input type="hidden" id="woocommerce-shipping-calculator-nonce" name="woocommerce-shipping-calculator-nonce" value="85b497516d" /><input type="hidden" name="_wp_http_referer" value="/koszyk/" />	</section>
 </form>
 
 			</td>
@@ -360,8 +362,9 @@ var wc_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-
 		})();
 		
 </script>
+<script id="payu-gateway-js" src="/makajuto-sklep/wp-content/plugins/woo-payu-payment-gateway/assets/js/payu-gateway.js?ver=2.12.2"></script>
 <script id="mk-site-js-extra">
-var MK = {"ajax":"/?wc-ajax=%%endpoint%%","koszyk":"/makajuto-sklep/koszyk/","nonce":"3446ed37c0","admin":"/makajuto-sklep/wp-admin/admin-ajax.php"};
+var MK = {"ajax":"/?wc-ajax=%%endpoint%%","koszyk":"/makajuto-sklep/koszyk/","nonce":"ae50bea3de","admin":"/makajuto-sklep/wp-admin/admin-ajax.php"};
 //# sourceURL=mk-site-js-extra
 </script>
 <script data-wp-strategy="defer" defer id="mk-site-js" src="/makajuto-sklep/wp-content/themes/makajuto/assets/js/site.js?ver=1795804348"></script>
